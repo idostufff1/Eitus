@@ -19,6 +19,10 @@ a {
     text-decoration: none;
 }
 
+p {
+    max-width: 1000px;
+}
+
 a:hover {
     color: #939ab7;
 }
@@ -34,7 +38,7 @@ hr {
     font-weight: bold;
 }
 
-h1 {
+h1,h3 {
     color: hotpink;
 }
 
