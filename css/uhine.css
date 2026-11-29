@@ -13,8 +13,6 @@ body {
     padding: 1rem 25px;
 }
 
-
-
 p {
     margin-left: 25px;
     margin-right: 25px;
@@ -56,16 +54,21 @@ hr {
 #lehed:hover {
     transform: scale(1.15);
 }
+
 h1,h3 {
     color: hotpink;
 }
 
 .pealkiri {
     color: hotpink;
+    transition: transform 0.15s;
+    display: inline-block;
+    transform-origin: left center;
 }
 
 .pealkiri:hover {
-    color: #b0477b
+    color: #b0477b;
+    transform: scale(1.07);
 }
 
 h2 {

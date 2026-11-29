@@ -1,10 +1,4 @@
-/* Avalehe CSS (ajajoon) */
-#ajajoone_pilt {
-    max-width: 100%;
-
-}
-
-
+/* Avalehe CSS */
 ul {
     margin-left: 25px;
     column-count: 1;
@@ -18,46 +12,26 @@ ul {
 
 #sisu {
     display: flex;
-    gap: 2rem;
-    align-items: flex-start;
+    justify-content: center;
+    padding-bottom: 25px;
+}
+
+#sisu:not(:has(#pildi_kast[style*="block"])) {   /* kui mängu pole valitud on tühjus */
+    display: none;
 }
 
 #mangu_info {
-    flex: 1;
-}
-
-#mangu_sisu {
-  display: flex;
-  gap: 1.5rem;
-  align-items: flex-start;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    align-items: center;
+    margin: 0 25px;
 }
 
 #mangu_tekst {
-    padding: 15px;
+    flex: 0 1 500px;
+    padding: 25px;
     background: #1e2030;
     border-left: 4px solid hotpink;
-    flex: 1;
     margin: 0;
-}
-
-#mangu_pilt {
-    flex: 0 0 280px;
-    width: 280px;
-    max-width: 100%;
-    height: auto;
-    border-radius: 8px;
-}
-
-#ajajoon li {
-  margin-bottom: 0.6rem;
-}
-
-#ajajoon a {
-    display: inline-block;
-    transform-origin: left center;
-    transition: transform 0.15s;
-}
-
-#ajajoon a:hover {
-    transform: scale(1.15);
 }
