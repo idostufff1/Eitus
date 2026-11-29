@@ -5,6 +5,7 @@
 <title>GTA ajajoon</title>
 <link rel="stylesheet" href="css/uhine.css">
 <link rel="stylesheet" href="css/index.css">
+<link rel="stylesheet" href="css/ajajoon.css">
 </head>
 <body>
 
@@ -21,31 +22,29 @@
 </div>
 <hr>
 
-<p>Siin on kõik Grand Theft Auto mängud aastate järjekorras. Vajuta mängu nime peale, siis tuleb selle kohta natuke juurde.</p>
+<p>Siin on kõik Grand Theft Auto mängud aastate järjekorras. Vajuta ajajoonel mängu peale, siis tuleb selle kohta natuke juurde.</p>
 
 <h2>Ajajoon</h2>
 
-<img id="ajajoone_pilt" src="pildid/ajajoon.png" alt="GTA ajajoon">
+<!-- ajajoon, iga punkt on üks mäng. id peab olema sama mis ajajoon.js failis -->
+<div id="ajajoon_riba">
+    <div class="punkt" id="gta1" onclick="naita('gta1')"><span class="punkti_aasta">1997</span><br>GTA</div>
+    <div class="punkt" id="london" onclick="naita('london')"><span class="punkti_aasta">1999</span><br>London 1969</div>
+    <div class="punkt" id="gta2" onclick="naita('gta2')"><span class="punkti_aasta">1999</span><br>GTA 2</div>
+    <div class="punkt" id="gta3" onclick="naita('gta3')"><span class="punkti_aasta">2001</span><br>GTA III</div>
+    <div class="punkt" id="vc" onclick="naita('vc')"><span class="punkti_aasta">2002</span><br>Vice City</div>
+    <div class="punkt" id="sa" onclick="naita('sa')"><span class="punkti_aasta">2004</span><br>San Andreas</div>
+    <div class="punkt" id="advance" onclick="naita('advance')"><span class="punkti_aasta">2004</span><br>Advance</div>
+    <div class="punkt" id="lcs" onclick="naita('lcs')"><span class="punkti_aasta">2005</span><br>Liberty City Stories</div>
+    <div class="punkt" id="vcs" onclick="naita('vcs')"><span class="punkti_aasta">2006</span><br>Vice City Stories</div>
+    <div class="punkt" id="gta4" onclick="naita('gta4')"><span class="punkti_aasta">2008</span><br>GTA IV</div>
+    <div class="punkt" id="cw" onclick="naita('cw')"><span class="punkti_aasta">2009</span><br>Chinatown Wars</div>
+    <div class="punkt" id="gta5" onclick="naita('gta5')"><span class="punkti_aasta">2013</span><br>GTA V</div>
+    <div class="punkt" id="gta6" onclick="naita('gta6')"><span class="punkti_aasta">2026</span><br>GTA VI</div>
+</div>
 
 
 <div id="sisu">
-<ul id="ajajoon">
-<li>1997 - <a href="#" class="teal" onclick="naita('gta1'); return false;">Grand Theft Auto</a></li>
-<li>1999 - <a href="#" class="teal" onclick="naita('london'); return false;">GTA London 1969</a></li>
-<li>1999 - <a href="#" class="teal" onclick="naita('gta2'); return false;">Grand Theft Auto 2</a></li>
-<li>2001 - <a href="#" class="teal" onclick="naita('gta3'); return false;">Grand Theft Auto III</a></li>
-<li>2002 - <a href="#" class="teal" onclick="naita('vc'); return false;">Vice City</a></li>
-<li>2004 - <a href="#" class="teal" onclick="naita('sa'); return false;">San Andreas</a></li>
-<li>2004 - <a href="#" class="teal" onclick="naita('advance'); return false;">Advance</a></li>
-<li>2005 - <a href="#" class="teal" onclick="naita('lcs'); return false;">Liberty City Stories</a></li>
-<li>2006 - <a href="#" class="teal" onclick="naita('vcs'); return false;">Vice City Stories</a></li>
-<li>2008 - <a href="#" class="teal" onclick="naita('gta4'); return false;">Grand Theft Auto IV</a></li>
-<li>2009 - <a href="#" class="teal" onclick="naita('cw'); return false;">Chinatown Wars</a></li>
-<li>2013 - <a href="#" class="teal" onclick="naita('gta5'); return false;">Grand Theft Auto V</a></li>
-<li>2026 - <a href="#" class="teal" onclick="naita('gta6'); return false;">Grand Theft Auto VI</a></li>
-</ul>
-
-
 
 <div>
 
@@ -54,8 +53,16 @@
 <p class="aasta" id="mangu_aasta"></p>
 
 <div id="mangu_info">
-    <p id="mangu_tekst">Vali vasakult üks mäng</p>
-    <img id="mangu_pilt" src="" alt="">
+    <p id="mangu_tekst">Vali ajajoonelt üks mäng</p>
+
+    <!-- pildid, alguses peidus kuni mäng on valitud -->
+    <div id="pildi_kast">
+        <img id="mangu_pilt" src="" alt="">
+        <br>
+        <button onclick="eelmine_pilt()">&lt;</button>
+        <span id="pildi_number"></span>
+        <button onclick="jargmine_pilt()">&gt;</button>
+    </div>
 </div>
 
 </div>
@@ -65,6 +72,6 @@
 
 <p>Rühmatöö, Eitus</p>
 
-<script src="js/ajajoon.js"></script>
+<script src="js/ajajoon.js?v=2"></script>
 </body>
 </html>
