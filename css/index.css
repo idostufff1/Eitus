@@ -1,12 +1,63 @@
 /* Avalehe CSS (ajajoon) */
 #ajajoone_pilt {
     max-width: 100%;
-    border: 2px solid #c6a0f6;
-    border-radius: 100px;
+
 }
 
 
 ul {
-    column-count: 3;
-    width: 50%;
+    margin-left: 25px;
+    column-count: 1;
+    width: 15%;
+    padding: 15px;
+    padding-left: 40px;
+    border: 2px solid hotpink;
+    border-radius: 10px;
+
+}
+
+#sisu {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+#mangu_info {
+    flex: 1;
+}
+
+#mangu_sisu {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+#mangu_tekst {
+    padding: 15px;
+    background: #1e2030;
+    border-left: 4px solid hotpink;
+    flex: 1;
+    margin: 0;
+}
+
+#mangu_pilt {
+    flex: 0 0 280px;
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+#ajajoon li {
+  margin-bottom: 0.6rem;
+}
+
+#ajajoon a {
+    display: inline-block;
+    transform-origin: left center;
+    transition: transform 0.15s;
+}
+
+#ajajoon a:hover {
+    transform: scale(1.15);
 }
