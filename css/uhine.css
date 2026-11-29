@@ -13,6 +13,21 @@ body {
     padding: 1rem 25px;
 }
 
+#mangu_info {
+    margin-left: 20px;
+}
+
+#mangu_tekst {
+    padding: 15px;
+    background: #1e2030;
+    border-left: 4px solid hotpink;
+
+}
+p {
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
 a {
     color: #b8c0e0;
     font-weight: bold;
@@ -24,7 +39,8 @@ a:hover {
 }
 
 hr {
-    color: #c6a0f6;
+    border: 0;
+    border-top: 1px solid #c6a0f6;
 }
 
 .disabled {
@@ -32,6 +48,7 @@ hr {
     cursor: not-allowed;
     color: #7077a0;
     font-weight: bold;
+    border-bottom: 2px solid #7077a0;
 }
 
 h1 {
@@ -48,15 +65,17 @@ h1 {
 
 h2 {
     color: hotpink;
+    margin-left: 25px;
 }
 
 .teal {
-    color: #5a5dce;
+    color: #4071cc;
 }
+
 .teal:hover {
     color: hotpink
 }
 
 .aasta {
-    color: cyan;
+    color: #7dc4e4;
 }

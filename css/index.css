@@ -1,6 +1,8 @@
 /* Avalehe CSS (ajajoon) */
 #ajajoone_pilt {
     max-width: 100%;
+    border: 2px solid #c6a0f6;
+    border-radius: 100px;
 }
 
 
