@@ -1,0 +1,43 @@
+#ajalugu_joon {
+    position: relative;
+    margin: 2rem 25px;
+}
+
+#ajalugu_joon::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 3px;
+    background: #c6a0f6;
+}
+
+
+.kast {
+    position: relative;
+    width: calc(50% - 30px);
+    margin-bottom: 2rem;
+    padding: 1.25rem 1.5rem;
+    background: #1e2030;
+    border: 2px solid hotpink;
+    border-radius: 10px;
+}
+
+.vasak {
+    margin-right: auto;
+}
+
+.parem {
+    margin-left: auto;
+}
+
+.kast h3 {
+    margin: 0 0 0.5rem;
+}
+
+.kast p {
+    margin: 0;
+    line-height: 1.6;
+}
+

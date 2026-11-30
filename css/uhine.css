@@ -14,19 +14,22 @@ body {
     padding: 1rem 25px;
 }
 
+#algus {
+    padding: 1rem 1.2rem;
+    background: #1e2030;
+    border-left: 4px solid hotpink;
+}
+
 p {
     margin-left: 25px;
     margin-right: 25px;
+    max-width: 1000px;
 }
 
 a {
     color: #b8c0e0;
     font-weight: bold;
     text-decoration: none;
-}
-
-p {
-    max-width: 1000px;
 }
 
 a:hover {
@@ -61,7 +64,6 @@ h1,h3 {
 }
 
 .pealkiri {
-    color: hotpink;
     transition: transform 0.15s;
     display: inline-block;
     transform-origin: left center;
@@ -75,16 +77,4 @@ h1,h3 {
 h2 {
     color: hotpink;
     margin-left: 25px;
-}
-
-.teal {
-    color: #4071cc;
-}
-
-.teal:hover {
-    color: hotpink
-}
-
-.aasta {
-    color: #7dc4e4;
 }

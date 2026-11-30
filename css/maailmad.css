@@ -1,0 +1,58 @@
+#linnad {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 25px;
+}
+
+.linn {
+    grid-column: span 2;
+    background: var(--taust);
+    border: 2px solid var(--piir);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+}
+
+.linn h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.7rem;
+    color: var(--piir);
+}
+
+.linn h4 {
+    margin: 0 0 1.25rem;
+    font-weight: normal;
+}
+
+.linn p {
+    margin: 0;
+    max-width: none;
+}
+
+.liberty {
+    --piir: #9fb4d0;
+    --taust: #1f2633;
+}
+
+.vice {
+    --piir: #ff6ad5;
+    --taust: #2b1a40;
+}
+
+.santos {
+    --piir: #ff9a3c;
+    --taust: #3a2220;
+}
+
+.fierro {
+    grid-column: 2 / span 2;
+    --piir: #e2573b;
+    --taust: #1e2b33;
+}
+
+.venturas {
+    grid-column: 4 / span 2;
+    --piir: #f5c542;
+    --taust: #3a1a22;
+}
+
