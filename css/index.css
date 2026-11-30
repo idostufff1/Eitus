@@ -39,32 +39,3 @@ ul {
 .aasta {
     color: #7dc4e4;
 }
-
-#pildi_kast {
-    display: none;
-    margin-left: 25px;
-    text-align: center;
-    width: 400px;
-}
-
-#pildi_kast img {
-    width: auto;
-    height: auto;
-    max-width: 450px;
-    max-height: 450px;
-}
-
-#pildi_kast button {
-    background-color: #1e2030;
-    color: hotpink;
-    border: 2px solid hotpink;
-    border-radius: 5px;
-    padding: 3px 12px;
-    margin: 5px;
-    cursor: pointer;
-}
-
-#pildi_kast button:hover {
-    background-color: hotpink;
-    color: #24273a;
-}

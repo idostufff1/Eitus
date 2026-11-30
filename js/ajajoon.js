@@ -10,7 +10,7 @@ var mangud = {
             Eesmärgiks on tõusta kuritegelikus maailmas järjest kõrgemale läbi autovarguste, röövimise ja palgamõrvade. Kogudes piisavalt punkte ja raha, saab karakter edasi liikuda järgmisesse linna.` },
   london: { nimi: "GTA London 1969", 
     aasta: 1999, 
-    pildid: ["pildid/GTA_London_1.jpg", "pildid/GTA_london_2.jpg"],
+    pildid: ["pildid/GTA_london_1.jpg", "pildid/GTA_London_2.jpg"],
     tekst: `Rockstar Canada poolt arendatud mäng, mille tegevus toimub 1969. aasta Londonis. Siin säilib esimesest GTA-st tuttav ülevalt alla vaade. Vastavalt mängu temaatikale toimub liiklus vasakul teepoolel ning kasutuses on ajastule iseloomulikud Briti autod, muusika, släng ja riietus.
             <br><br> Mängija kehastab kurjategijat, kes üritab läbi erinevate kuritegelike organisatsioonide Londonis endale nime teha. Sarnaselt esimesele GTA'le, puudub mängus keskne süzee, lugu areneb missioonide kaudu. ` },
   gta2: { nimi: "Grand Theft Auto 2", 
