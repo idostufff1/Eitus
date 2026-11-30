@@ -32,8 +32,9 @@
     margin-left: auto;
 }
 
-.kast h3 {
+.kast h2 {
     margin: 0 0 0.5rem;
+    font-size: 1.17em;
 }
 
 .kast p {
