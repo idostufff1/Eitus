@@ -1,15 +1,4 @@
 /* Avalehe CSS */
-ul {
-    margin-left: 25px;
-    column-count: 1;
-    width: 15%;
-    padding: 15px;
-    padding-left: 40px;
-    border: 2px solid hotpink;
-    border-radius: 10px;
-
-}
-
 #sisu {
     display: flex;
     justify-content: center;
@@ -34,6 +23,8 @@ ul {
     background: #1e2030;
     border-left: 4px solid hotpink;
     margin: 0;
+    min-height: 350px;
+    max-width: 450px;
 }
 
 .aasta {
@@ -44,14 +35,13 @@ ul {
     display: none;
     margin-left: 25px;
     text-align: center;
-    width: 400px;
+    width: 500px;
 }
 
 #pildi_kast img {
-    width: auto;
-    height: auto;
-    max-width: 450px;
-    max-height: 450px;
+    width: 500px;
+    height: 400px;
+    object-fit: contain;
 }
 
 #pildi_kast button {
