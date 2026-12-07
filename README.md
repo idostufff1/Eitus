@@ -1,6 +1,7 @@
 # Eitus
 
 Veebileht tutvustab Grand Theft Auto mängusarja kõiki osi ajajoone kaudu.
+Veebilehe link: https://kodu.ut.ee/~janarkarro/eitus/index.html
 
 ## Veebilehe eesmärk
 
